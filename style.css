@@ -1,0 +1,5 @@
+:root { color-scheme: dark; }
+body { background:#0a0d14; color:#e8ecf5; font:16px/1.6 system-ui, sans-serif; margin:0; padding:24px 16px; }
+main { max-width:680px; margin:0 auto; }
+h1 { font-weight:600; } h2 { color:#7cf0c9; font-weight:600; margin-top:2em; }
+a { color:#7cf0c9; } .muted { color:#97a0b5; } hr { border:0; border-top:1px solid #222a3a; margin:3em 0; }
